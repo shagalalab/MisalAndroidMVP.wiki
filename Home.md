@@ -11,3 +11,5 @@ Tómendegi sxemada MVPdiń bólimleri bir-biri menen qalay baylanısqanı kórse
 ![mvp_diagram](https://user-images.githubusercontent.com/8268042/36638345-b7a1f5c0-1a46-11e8-88ae-cd20683e9c77.png)
 
 Bul jerde háreket birinshi **View**'da baslanadı. Paydalanıwshı geybir háreket qıldı deyik, máselen bir knopkanı bastı, bunday jaǵdayda **View**'diń jalǵız wazıypası **Presenter**ǵa xabar beriw, mınanday knopka basıldı degen (1). Ol knopka basılǵannan keyin ne háreket bolıwı **View**'diń jumısı emes. Ítibar bergen bolsańız, **Presenter** tiykarǵi roldi oynaydı bul shablonda, **View** menen **Model**di baylanıstırıp. Keyin **Presenter** **Model**ge aytadı, magan mınanday-mınanday maǵlıwmatlar kerek (2), solardı ber dep. **Model** kerek maǵlıwmattı qaytaradı (3) ham **Presenter** **View**'ge jańa maǵlıwmattı jiberedi (4), mına taza maǵlıwmattı ekranda korset dep.
+
+[Keyingi bólimde](https://github.com/shagalalab/MisalAndroidMVP/wiki/MVP-praktika) MVPdi ámelde qalay paydalanıwdı kórip shıǵamız.
