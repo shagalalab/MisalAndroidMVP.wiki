@@ -12,7 +12,7 @@ Kórip turǵanińızday, shep jaqta **View** qatlamı jaylasqan hám ol *LoginAc
 ## View
 Eger itibar bergen bolsańız, **View** qatlamında eki fayl bar: *LoginActivity* hám *LoginView*. Endi soraw tuwıladi, bizge usı eki fayl shártpe, tek *LoginActivity*diń jetkilikli emespe? Ulıwma funkcional tárepten qarasaq *LoginActivity* barlıq bizge kerek jumıstı ózi-aq atqarıwı múmkin. Biraq *LoginView*ge itibarımızdı qaratayıq, onıń quramı tómendegishe:
 
-```
+```java
 public interface LoginView {
     void showUsernameError(int error);
     void hideUsernameError();
@@ -25,7 +25,7 @@ Javáda interfeyslerde tek metodlardiń atları kórsetiledi, olardiń klasslard
 
 Aldın aytqanımızday, bizlerdiń View qatlamımızda hesh qanday logika bolmawı hám tek UIǵa baylanıslı háreketler menen shuǵillanıwı kerek. **LoginView**ǵa itibar bergen bolsańiz, bul metodlar barlıǵi presenterden shaqırılatuǵin metodlar. Yaǵniy presenter kerekli ámellerdi qılıp bolıp, UIda neni ózgertiw kerekligin sheshedi hám kerekli metodlardı shaqıradı. Máselen *showUsernameError* metodin paydalanıwshı atı natuwrı berilgeninde shaqıradı.
 
-```
+```java
 // Presenter mınanday jaratıladı
 LoginPresenter presenter = new LoginPresenter(this, UserRepository.getInstance()); // bul jerde this dep LoginView názerde tutılmaqta
 
@@ -38,7 +38,7 @@ Presenterde ilaji barinsha tek taza java klasslar boliwi kerek, yaǵniy ilaji bo
 
 Presenterdiń metodları ádette **View** qatlamınan shaqırıladı. Onnan keyin, Presenter jaratilǵanda oǵan kerek bolǵan barlıq obyektlerdi konstruktor arqali beriw kerek. Bul test qılıw ushın júdá áhmiyetli, bul haqqında keleshekte test haqqında maqalada ele toqtap ótemiz.
 
-```
+```java
 // Presenterdiń bir metodınan mısal
 public void login(String username, String password) {
     if (!validate(username, password)) return;
@@ -58,7 +58,7 @@ public void login(String username, String password) {
 ## Model
 **Model** qatlamında ádette model (POJO - Plain Old Java Object) klasslar hámde sol modeller menen islesetuǵin klasslar boladı. Bizlerdiń ápiwayı mısalımızda *User* model klassi hám *UserRepository* klassı bar. *UserRepository* real dunyada maǵliwmatlar bazasınan yaki tarmaq arqalı API'lar menen baylanisip, maǵliwmatlardı alıwǵa juwap beredi. 
 
-```
+```java
 public int login(String username, String password) {
     // bul jerde userList lokal jaratilǵan maǵlıwmat, onin ornina maglıwmatlar bazası yaki tarmaq API bolıwıda múmkin
     for (User user : userList) {
